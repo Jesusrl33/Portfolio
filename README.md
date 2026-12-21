@@ -1,35 +1,37 @@
-## Descripción
+# Portfolio · Jesús Rodríguez López
 
-Sitio web estático que centraliza mi perfil técnico como Técnico de Sistemas y Automatización IA Aplicada, acceso al CV y enlaces a proyectos en desarrollo y producción.
+Portafolio personal estático, en negro y verde fósforo, con tipografía IBM Plex, terminal web interactiva y descarga de CV en español e inglés.
 
 ## Características
 
-- Terminal web interactiva para navegación mediante comandos.
-- Diseño responsive para escritorio y móvil.
-- Descarga directa de CV en PDF.
-- Enlaces a repositorios, LinkedIn y correo electrónico.
+- Terminal web funcional: `help`, `whoami`, `skills`, `projects`, `contact`, `open sql | api | auto` y `clear`.
+- Diseño responsive y accesible: menú móvil, modales con foco atrapado, `prefers-reduced-motion` y navegación por teclado.
+- CV descargable en español e inglés.
+- Sección de proyectos con datos reales de los repositorios.
+- Sin frameworks: HTML, CSS y JavaScript vanilla.
 
 ## Stack
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla)
+- JavaScript (vanilla)
 - GitHub Pages (despliegue)
 
 ## Proyectos referenciados
 
 ### MyVetHuella
-- Repositorio: [github.com/Jesusr133/MyVetHuella](https://github.com/Jesusr133/MyVetHuella)
+- Repositorio: [github.com/Jesusrl33/MyVetHuella](https://github.com/Jesusrl33/MyVetHuella)
 - Stack: Node.js, Express, MariaDB, HTML/CSS/JS
-- Detalles: API REST, gestión de reservas con tres roles (`cliente`, `empleado`, `jefe`), sesiones `httpOnly`, hash de contraseñas con `bcrypt` y 23 pruebas automatizadas.
+- Detalles: API REST, gestión de reservas con tres roles (`cliente`, `empleado`, `jefe`), sesiones `httpOnly`, contraseñas con `bcrypt` y 23 pruebas automatizadas.
 
-### VideoFactory (en desarrollo)
-- Repositorio: [github.com/Jesusr133/VIDEOFACTORY](https://github.com/Jesusr133/VIDEOFACTORY)
-- Stack: Python, GUI (`gui_app.py`)
-- Detalles: Aplicación de escritorio local-first para generación automatizada de vídeo y pruebas de voz (TTS). Empaquetado portátil en desarrollo.
+### VIDEOFACTORY
+- Repositorio: [github.com/Jesusrl33/VIDEOFACTORY](https://github.com/Jesusrl33/VIDEOFACTORY)
+- Stack: Python, FFmpeg, TTS, YouTube Data API v3
+- Detalles: aplicación de escritorio y pipeline para generar vídeos 16:9 y 9:16 con voz TTS, imágenes, subtítulos quemados, música y subida opcional a YouTube.
 
 ## Contacto
 
-- Web: [jesusr133.github.io/Portfolio](https://jesusr133.github.io/Portfolio)
-- LinkedIn: [linkedin.com/in/jesusrodriguezlopez99](https://linkedin.com/in/jesusrodriguezlopez99)
-- Email: jesusrodriguezlopez99@gmail.com
+- Web: [jesusrl33.github.io/Portfolio](https://jesusrl33.github.io/Portfolio/)
+- GitHub: [github.com/Jesusrl33](https://github.com/Jesusrl33)
+- LinkedIn: [linkedin.com/in/jesusrodriguezlopez99](https://www.linkedin.com/in/jesusrodriguezlopez99)
+- Email: [jesusrodriguezlopez99@gmail.com](mailto:jesusrodriguezlopez99@gmail.com)
